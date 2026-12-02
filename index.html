@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="María del Pilar Ruiz Lucena">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Atlas histórico y científico de la Campiña cordobesa en el año 970, durante el reinado de al-Ḥakam II.">
+  <title>Cartografías del tiempo · Atlas 970</title>
+  <link rel="stylesheet" href="css/atlas.css">
+  <link rel="stylesheet" href="css/portada.css">
+  <link rel="stylesheet" href="css/artesanos.css">
+  <link rel="stylesheet" href="css/laboratorios.css">
+  <script defer src="js/coleccion.js"></script>
+  <script defer src="datos/museo970.js"></script>
+  <script defer src="js/exposicion.js"></script>
+  <script defer src="cartografia/viario970.js"></script>
+  <script defer src="js/atlas.js"></script>
+  <script defer src="js/labs.js"></script>
+  <script defer src="js/investigaciones.js"></script>
+  <script defer src="js/experiencias.js"></script>
+  <script defer src="js/artesanos.js"></script>
+  <script defer src="js/laboratorios-datos.js"></script>
+  <script defer src="js/laboratorios970.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="masthead">
+    <a class="brand" href="#inicio">CARTOGRAFÍAS <i>del tiempo</i></a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#atlas">Atlas</a>
+      <a href="#historia">Museo</a>
+      <a href="#ciencia">Laboratorios</a>
+      <a href="#archivo">Archivo</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section id="inicio" class="opening">
+      <div class="cover-title">
+        <p class="cover-overline">ATLAS HISTÓRICO DE LA CAMPIÑA CORDOBESA</p>
+        <h1>Cartografías <em>del tiempo</em></h1>
+        <div class="cover-ornament" aria-hidden="true"><span></span><svg viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 2 32 12 46 24 32 36 24 46 16 36 2 24 16 12Z"/><path d="M12 12H36V36H12Z" transform="rotate(22.5 24 24)"/><path d="M24 8 40 24 24 40 8 24Z"/><circle cx="24" cy="24" r="5"/></g></svg><span></span></div>
+        <p class="cover-period">Campiña cordobesa <span aria-hidden="true">·</span> <strong>970 d. C.</strong></p>
+        <p class="cover-subtitle">Territorio, sociedad y conocimiento en tiempos del califa <span class="no-break">al-Ḥakam II</span> (961–976).</p>
+      </div>
+      <figure class="cover-landscape">
+        <img src="recursos/portada-paisaje-970.webp" width="907" height="347" alt="Recreación interpretativa de un paisaje rural andalusí con campos, caminos, un asentamiento fortificado hipotético y montañas al fondo">
+      </figure>
+      <nav class="cover-gateways" aria-label="Explorar Cartografías del tiempo">
+        <a class="cover-gate gate-atlas" href="#atlas"><div class="gate-copy"><span class="gate-number">01 · TERRITORIO</span><h2>Atlas interactivo</h2><p>Relieve, agua, asentamientos y caminos.</p><span class="gate-button">Explorar <span aria-hidden="true">→</span></span></div><div class="gate-art"><img src="cartografia/relieve.webp" alt="Relieve real de la Campiña, IGN–CNIG"></div></a>
+        <a class="cover-gate gate-museum" href="#historia"><div class="gate-copy"><span class="gate-number">02 · HISTORIA</span><h2>Museo histórico</h2><p>Trece salas de historia, sociedad y cultura material.</p><span class="gate-button">Visitar <span aria-hidden="true">→</span></span></div><div class="gate-art"><img src="recursos/06_bote_califal.webp" alt="Bote de marfil califal, ca. 950–975, Metropolitan Museum of Art"></div></a>
+        <a class="cover-gate gate-science" href="#ciencia"><div class="gate-copy"><span class="gate-number">03 · CIENCIA</span><h2>Laboratorios del tiempo</h2><p>Agua, plantas, cielo, materiales y memoria ambiental.</p><span class="gate-button">Investigar <span aria-hidden="true">→</span></span></div><div class="gate-art"><img src="recursos/portada-saberes.webp" alt="Ilustración conceptual de un instrumento astronómico, un matraz moderno y sustancias naturales"></div></a>
+        <a class="cover-gate gate-archive" href="#archivo"><div class="gate-copy"><span class="gate-number">04 · EVIDENCIAS</span><h2>Archivo documental</h2><p>Fuentes, mapas, textos e investigaciones científicas.</p><span class="gate-button">Consultar <span aria-hidden="true">→</span></span></div><div class="gate-art"><img src="recursos/02_coras_IECA.webp" alt="Mapa histórico de las coras de al-Andalus publicado por el IECA"></div></a>
+      </nav>
+      <section class="cover-chronology" aria-labelledby="timeline-title">
+        <div class="chronology-heading"><span aria-hidden="true">✦</span><h2 id="timeline-title">El horizonte de 970</h2><span aria-hidden="true">✦</span></div>
+        <p class="chronology-intro">Cinco fechas para situar la Campiña en el siglo X. Selecciona un acontecimiento para explorar su significado histórico.</p>
+        <div id="timeline-dates" class="timeline-dates" aria-label="Fechas de contexto"></div>
+        <div class="chronology-reading"><p id="timeline-detail" aria-live="polite"></p><a id="timeline-room" href="#sala/2">Explorar la sala relacionada <span aria-hidden="true">→</span></a></div>
+      </section>
+    </section>
+    <section id="atlas" class="wrap page" hidden>
+      <div class="sectionhead"><p class="eyebrow">Atlas · 970 d. C.</p><h1>El territorio de la memoria</h1><p>Del Guadalquivir a las Subbéticas. Activa las capas para comparar el terreno actual con las referencias del siglo X.</p></div>
+      <div class="atlasgrid">
+        <div>
+          <div id="map"><svg tabindex="0" id="geo" viewBox="0 0 1000 800" role="group" aria-label="Mapa de la Campiña cordobesa"></svg><div class="map-north" aria-label="Norte hacia arriba">N ↑</div><div class="map-scale" id="map-scale"></div><div class="zoom"><button id="plus" aria-label="Acercar">+</button><button id="minus" aria-label="Alejar">−</button><button id="reset" aria-label="Restablecer el encuadre">↺</button></div></div>
+          <p id="ground-reading" aria-live="polite">Selecciona un punto del terreno para consultar altura y pendiente medias.</p>
+          <details id="relief3d">
+            <summary>Examinar el relieve en tres dimensiones</summary>
+            <div class="terrain-intro">
+              <p>Modelo digital del terreno derivado del <strong>MDT25 del IGN–CNIG</strong>. Aquí sí puedes girar, inclinar y exagerar el relieve para comprender mejor la posición de los cerros, corredores y piedemontes.</p>
+            </div>
+            <div class="terrain-controls" role="group" aria-label="Controles del relieve tridimensional">
+              <label>Giro
+                <input id="terrain-angle" type="range" min="0" max="360" value="36">
+              </label>
+              <label>Inclinación
+                <input id="terrain-tilt" type="range" min="25" max="70" value="52">
+              </label>
+              <label>Exageración vertical
+                <input id="terrain-exaggeration" type="range" min="1" max="8" step="0.5" value="4.5">
+              </label>
+              <label>Escala
+                <input id="terrain-zoom" type="range" min="80" max="165" value="110">
+              </label>
+              <button type="button" id="terrain-reset-view">Vista inicial</button>
+              <button type="button" id="terrain-top-view">Vista cenital</button>
+            </div>
+            <canvas id="terrain-canvas" width="980" height="560" aria-label="Vista tridimensional interactiva del relieve actual"></canvas>
+            <p id="terrain-caption">La visualización mantiene la topografía real y exagera la componente vertical solo para facilitar la lectura del relieve. No representa edificios ni reconstrucciones históricas.</p>
+          </details>
+          <fieldset id="layers"><legend>Capas del mapa</legend></fieldset>
+          <details><summary>Procedencia y precisión cartográfica</summary><p>Relieve IGN–CNIG e hidrografía IECA de referencia contemporánea, en EPSG:4326. El sombreado modeliza la iluminación. Las geometrías de la aplicación están simplificadas a 0,00035°. Los puntos representan referencias toponímicas actuales.</p><p>Viario del IECA, p. 158: una geometría atribuida al siglo X y catorce al XII. Activa ambas capas para compararlas; no son todos los caminos existentes. La georreferenciación experimental del mapa de origen obtuvo un error RMS de ajuste de 372 m y de validación cruzada de 1,16 km. La traza representa un itinerario esquemático.</p><a href="#sala/13">Consultar fuentes cartográficas</a></details>
+        </div>
+        <aside class="mapaside"><label for="places" class="eyebrow">Explorar enclaves</label><select id="places"></select><div aria-live="polite"><h2 id="placeTitle"></h2><p id="placeText"></p><p><a id="placeSource" href="#archivo">Consultar la fuente</a></p></div><a href="#sala/3">Ver el catálogo de asentamientos</a><hr><a href="#sala/11">Comparar perfiles del terreno e itinerarios</a></aside>
+      </div>
+    </section>
+    <section id="historia" class="wrap page" hidden>
+      <header class="museum-door"><div class="museum-door-copy"><p class="museum-kicker">EXPOSICIÓN PERMANENTE · SIGLO X</p><h1>La Campiña <em>en 970</em></h1><p>Del campo a la ciudad: descubre el trabajo, los intercambios, los saberes y las desigualdades del mundo califal.</p><a class="museum-gold" href="#sala/1">Comenzar la visita →</a></div><figure><img src="recursos/museo/zoco-interpretacion.webp" alt="Ilustración interpretativa de comerciantes y compradores entre puestos de un mercado andalusí"><figcaption>Evocación artística de un zoco urbano de la Córdoba califal · no reconstrucción de un lugar concreto. <a href="https://dialnet.unirioja.es/buscar/documentos?querysDismax.DOCUMENTAL_TODO=Clap%C3%A9s+Salmoral+comerciales">Investigación arqueológica sobre espacios comerciales</a>.</figcaption></figure></header>
+      <div id="chapters" aria-label="Salas de la exposición"></div>
+    </section>
+    <section id="sala" class="wrap page" hidden>
+      <nav class="crumb" aria-label="Ruta de la sala"><a href="#historia">Todas las salas</a></nav>
+      <article id="article"></article>
+    </section>
+    <section id="archivo" class="wrap page" hidden>
+      <div class="sectionhead"><p class="eyebrow">Archivo documental · 970</p><h1>Las pruebas de la historia</h1><p>Consulta qué aporta cada documento a la investigación y con qué salas se relaciona.</p></div>
+      <label for="archive-query">Buscar en el archivo</label><input id="archive-query" type="search" placeholder="Ej. Zóñar, Bulay, cartografía">
+      <div id="archive-items"></div>
+      <details id="creditos-graficos">
+        <summary>Créditos de imágenes, diagramas y mapas</summary>
+        <p>Materiales de Cartografías del tiempo, coord. María del Pilar Ruiz Lucena. Las condiciones indicadas para cada recurso externo se aplican al archivo correspondiente.</p>
+        <h2>Elaboración propia</h2>
+        <ul>
+          <li>Gráfico del modelo geométrico del proyecto a la latitud de Aguilar de la Frontera.  <small>(<code>recursos/09_sombra_solar.webp</code>)</small></li>
+          <li>Gráfico original de síntesis cronológica basado en Martín-Puertas y colaboradores (2008). <a href="https://doi.org/10.1177/0959683608093533">Estudio del registro de Zóñar</a> <small>(<code>recursos/10_intervalo_zonar.webp</code>)</small></li>
+          <li>Diagrama comparativo del dossier Atlas 970 con cotas contemporáneas.  <small>(<code>recursos/cotas.svg</code>)</small></li>
+          <li>Esquema didáctico del dossier Atlas 970 sobre el Calendario de Córdoba de 961.  <small>(<code>recursos/calendario.svg</code>)</small></li>
+          <li>Diagrama didáctico del ciclo químico de la cal.  <small>(<code>recursos/ciclo_cal.svg</code>)</small></li>
+          <li>Esquemas vectoriales didácticos del proyecto sobre manzanilla, hinojo, rosa y romero.  <small>(<code>recursos/chamomile.svg</code>, <code>recursos/fennel.svg</code>, <code>recursos/rose.svg</code>, <code>recursos/rosemary.svg</code>)</small></li>
+          <li>Esquema museográfico sobre formación, derechos y trabajo intelectual.  <small>(<code>recursos/museo/vidas.svg</code>)</small></li>
+          <li>Esquema didáctico propio de soporte, tinta y cálamo.  <small>(<code>recursos/sala7/muzna.svg</code>)</small></li>
+        </ul>
+        <h2>Elaboración propia a partir de datos o cartografía oficiales</h2>
+        <ul>
+          <li>Relieve, mapa de enclaves y perfiles. Obras derivadas del MDT25 del IGN–CNIG (scne.es), condiciones de reutilización compatibles con CC BY 4.0. El proyecto aplica sombreado, representación de enclaves o extracción de perfiles, según el archivo. <a href="https://centrodedescargas.cnig.es/CentroDescargas/mdt25">Producto MDT25 del CNIG</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> <small>(<code>cartografia/relieve.webp</code>, <code>recursos/01_mapa_territorio.webp</code>, <code>recursos/04_perfiles_mdt.webp</code>)</small></li>
+          <li>Mapas elaborados por el proyecto. Relieve derivado del MDT25 del IGN–CNIG (scne.es) e hidrografía de referencia del IECA, Junta de Andalucía (DERA). Sombreado, selección y composición de capas por el proyecto. <a href="https://centrodedescargas.cnig.es/CentroDescargas/mdt25">Producto MDT25 del CNIG</a> · <a href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/dega/datos-espaciales-de-referencia-de-andalucia-dera">Datos DERA del IECA</a> · <a href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/dega/aviso-legal">Condiciones de reutilización del IECA</a> <small>(<code>cartografia/lagunas.webp</code>, <code>recursos/laboratorios/zonar-territorio.png</code>)</small></li>
+        </ul>
+        <h2>Recreaciones e ilustraciones artísticas del proyecto</h2>
+        <ul>
+          <li>Recreaciones interpretativas del paisaje rural y del zoco califal. La documentación de continuidad identifica el uso de IA en las recreaciones del proyecto.  <small>(<code>recursos/portada-paisaje-970.webp</code>, <code>recursos/museo/zoco-interpretacion.webp</code>)</small></li>
+          <li>Ilustración conceptual de laboratorio preparada para el proyecto. El archivo y el dossier consultado no identifican el procedimiento de creación de esta pieza.  <small>(<code>recursos/portada-saberes.webp</code>)</small></li>
+        </ul>
+        <h2>Dominio público y CC0</h2>
+        <ul>
+          <li>Bote califal de marfil, Córdoba, ca. 950–975. The Metropolitan Museum of Art, The Cloisters Collection, 1970, inv. 1970.324.5. Fotografía Open Access en dominio público (CC0). Versión WebP y detalle recortado, respectivamente. <a href="https://www.metmuseum.org/art/collection/search/471973">Ficha del Met</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> <small>(<code>recursos/06_bote_califal.webp</code>, <code>recursos/portada-ciencia.webp</code>)</small></li>
+          <li>Folio en escritura cúfica, siglo X. Autoría histórica sin identificar. Reproducción de dominio público según la ficha de la imagen. <a href="https://commons.wikimedia.org/wiki/File:Folio_with_Kufic_Script%2C_10th_century.jpg">Ficha de Wikimedia Commons</a> <small>(<code>recursos/sala7/lubna.jpg</code>)</small></li>
+          <li>Instrumental de Al-Taṣrīf, copia manuscrita del siglo XV. Reproducción de dominio público según la ficha de la imagen. <a href="https://commons.wikimedia.org/wiki/File:Zahrawi1.png">Ficha de Wikimedia Commons</a> <small>(<code>recursos/sala7/zahrawi.png</code>)</small></li>
+          <li>Abdallah ibn al-Fadl, Tres médicos preparando un medicamento, 1224. Cleveland Museum of Art, John L. Severance Fund, 1977.91.b. Imagen reducida y recomprimida. <a href="https://www.clevelandart.org/art/1977.91.b">Ficha del museo</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> <small>(<code>recursos/sala7/juljul.jpg</code>)</small></li>
+        </ul>
+        <h2>Creative Commons</h2>
+        <ul>
+          <li>Instituto de Estadística y Cartografía de Andalucía, Junta de Andalucía. Atlas de la Historia del Territorio de Andalucía, pp. 64–65. Mapas reproducidos en WebP. CC BY 4.0 según las condiciones generales de reutilización del IECA. <a href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/atlasterritorio/at/pdf/13_organizacionterritorialdealandalus.pdf">Publicación original</a> · <a href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/dega/aviso-legal">Aviso legal del IECA</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> <small>(<code>recursos/02_coras_IECA.webp</code>, <code>recursos/03_distritos_IECA.webp</code>)</small></li>
+          <li>Instituto de Estadística y Cartografía de Andalucía, Junta de Andalucía. Atlas de la Historia del Territorio de Andalucía, pp. 158–159. Reproducción en WebP. CC BY 4.0 según las condiciones generales de reutilización del IECA. <a href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/atlasterritorio/at/pdf/52_elviariomedieval.pdf">Publicación original</a> · <a href="https://www.juntadeandalucia.es/institutodeestadisticaycartografia/dega/aviso-legal">Aviso legal del IECA</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> <small>(<code>recursos/11_viario_IECA.webp</code>)</small></li>
+          <li>Luis García (Zaqarbal), fotografía del Bote de Zamora, Museo Arqueológico Nacional. Copia de la fotografía original. CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Bote_de_Zamora_%28M.A.N._Madrid%29_01.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> <small>(<code>recursos/sala7/subh.jpg</code>)</small></li>
+          <li>Ángel M. Felicísimo, fotografía del mihrab de la Mezquita de Córdoba. Imagen reducida y recomprimida. CC BY-SA 2.0. <a href="https://commons.wikimedia.org/wiki/File:Mihrab_de_la_mezquita_de_C%C3%B3rdoba_%2817060237467%29.jpg">Ficha de Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> <small>(<code>recursos/sala7/hakam.jpg</code>)</small></li>
+        </ul>
+      </details>
+    </section>
+    <section id="ciencia" class="wrap page" hidden>
+      <div class="sectionhead"><p class="eyebrow">Laboratorios del tiempo</p><h1>El arte de medir</h1><p>Experimenta con los procesos que ayudan a interpretar el paisaje y la tecnología del Califato.</p></div>
+      <nav id="labtabs" aria-label="Laboratorios"></nav>
+      <div id="experiment"></div>
+    </section>
+  </main>
+  <dialog id="object-viewer" aria-label="Examinar recurso visual"><form method="dialog"><button class="primary">Cerrar ampliación</button></form><div></div></dialog>
+  <footer class="project-footer"><p class="footer-author">© 2026 María del Pilar Ruiz Lucena</p><p class="footer-rights">Cartografías del tiempo · Todos los derechos reservados.</p></footer>
+</body>
+</html>
